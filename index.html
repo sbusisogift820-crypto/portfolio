@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sbusiso Mtimunye | Data Scientist & AI Engineer</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts & FontAwesome Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0f19;
+      color: #e2e8f0;
+    }
+    .font-code { font-family: 'Fira Code', monospace; }
+    
+    /* Neon Glow Effects */
+    .glow-cyan { text-shadow: 0 0 12px rgba(0, 240, 255, 0.6); }
+    .border-glow {
+      box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+      border: 1px solid rgba(0, 240, 255, 0.2);
+    }
+    .border-glow:hover {
+      box-shadow: 0 0 25px rgba(0, 240, 255, 0.4);
+      border-color: rgba(0, 240, 255, 0.6);
+    }
+
+    /* Glassmorphism */
+    .glass-card {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 glass-card border-b border-slate-800 px-6 py-4 flex justify-between items-center">
+    <div class="text-cyan-400 font-code font-bold text-xl tracking-wider glow-cyan">
+      &lt;Sbusiso.AI /&gt;
+    </div>
+    <ul class="flex gap-6 text-sm font-code text-slate-300">
+      <li><a href="#about" class="hover:text-cyan-400 transition">01. About</a></li>
+      <li><a href="#projects" class="hover:text-cyan-400 transition">02. Projects</a></li>
+      <li><a href="#certs" class="hover:text-cyan-400 transition">03. Certs</a></li>
+      <li><a href="#contact" class="hover:text-cyan-400 transition">04. Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="about" class="min-h-screen pt-32 px-6 max-w-6xl mx-auto flex flex-col justify-center">
+    <div class="inline-block px-3 py-1 mb-4 text-xs font-code text-cyan-400 bg-cyan-950/50 border border-cyan-800 rounded-full w-fit">
+      ⚡ SYSTEM STATUS: ONLINE & READY TO BUILD
+    </div>
+    
+    <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4">
+      Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">Sbusiso Mtimunye</span>.
+    </h1>
+    
+    <p class="text-xl md:text-2xl text-slate-400 mb-8 max-w-3xl">
+      Final-Year IT Student | <span class="text-cyan-400 font-semibold">Aspiring Data Scientist</span> & <span class="text-blue-400 font-semibold">AI Engineer</span>.
+      Specializing in Machine Learning pipelines, Computer Vision, and Cloud Technologies.
+    </p>
+
+    <!-- Interactive Terminal Widget -->
+    <div class="w-full max-w-2xl glass-card rounded-lg border border-slate-800 overflow-hidden shadow-2xl font-code text-sm">
+      <div class="bg-slate-900/90 px-4 py-2 border-b border-slate-800 flex items-center gap-2">
+        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+        <span class="text-xs text-slate-500 ml-2">bash - sbusiso@portfolio:~</span>
+      </div>
+      <div class="p-4 space-y-2 text-slate-300">
+        <p><span class="text-cyan-400">guest@sbusiso:~$</span> cat background.json</p>
+        <p class="text-slate-400 pl-4">
+          {<br>
+          &nbsp;&nbsp;<span class="text-blue-300">"degree"</span>: "BSc in Information Technology",<br>
+          &nbsp;&nbsp;<span class="text-blue-300">"status"</span>: "Final Year Student",<br>
+          &nbsp;&nbsp;<span class="text-blue-300">"active_program"</span>: "CCAI Virtual Summer School 2026",<br>
+          &nbsp;&nbsp;<span class="text-blue-300">"stack"</span>: ["Python", "SQL", "FastAPI", "PyTorch", "MediaPipe"]<br>
+          }
+        </p>
+        <p><span class="text-cyan-400">guest@sbusiso:~$</span> <span class="animate-pulse">|</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-24 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-3">
+      <span class="text-cyan-400 font-code text-xl">02.</span> Featured Projects
+      <div class="h-[1px] bg-slate-800 flex-1 ml-4"></div>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <!-- Project 1 -->
+      <div class="glass-card p-6 rounded-xl border-glow transition-all">
+        <div class="flex justify-between items-start mb-4">
+          <i class="fa-solid fa-code-branch text-3xl text-cyan-400"></i>
+          <span class="text-xs font-code text-cyan-400 bg-cyan-950 px-2.5 py-1 rounded">Computer Vision / AI</span>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">VulaWavs — Sign Language Interface</h3>
+        <p class="text-slate-400 text-sm mb-4">
+          An interactive sign-language animation and translation interface powered by computer vision algorithms to convert key gestures into real-time digital communication.
+        </p>
+        <div class="flex flex-wrap gap-2 font-code text-xs text-slate-300">
+          <span class="bg-slate-800 px-2 py-1 rounded">FastAPI</span>
+          <span class="bg-slate-800 px-2 py-1 rounded">MediaPipe</span>
+          <span class="bg-slate-800 px-2 py-1 rounded">Python</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="glass-card p-6 rounded-xl border-glow transition-all">
+        <div class="flex justify-between items-start mb-4">
+          <i class="fa-solid fa-chart-line text-3xl text-blue-400"></i>
+          <span class="text-xs font-code text-blue-400 bg-blue-950 px-2.5 py-1 rounded">Data Science / Analytics</span>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">Telco Customer Churn Pipeline</h3>
+        <p class="text-slate-400 text-sm mb-4">
+          An end-to-end data analysis and machine learning pipeline assessing customer retention, performing feature engineering, and predicting churn trends.
+        </p>
+        <div class="flex flex-wrap gap-2 font-code text-xs text-slate-300">
+          <span class="bg-slate-800 px-2 py-1 rounded">Python</span>
+          <span class="bg-slate-800 px-2 py-1 rounded">Pandas</span>
+          <span class="bg-slate-800 px-2 py-1 rounded">Scikit-Learn</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Certifications Vault -->
+  <section id="certs" class="py-24 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-3">
+      <span class="text-cyan-400 font-code text-xl">03.</span> Certifications & Programs
+      <div class="h-[1px] bg-slate-800 flex-1 ml-4"></div>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <!-- Cert 1 -->
+      <div class="glass-card p-5 rounded-lg border border-slate-800 hover:border-cyan-500/50 transition">
+        <p class="text-xs font-code text-cyan-400 mb-1">Climate Change AI</p>
+        <h4 class="text-lg font-semibold text-white">CCAI Virtual Summer School 2026</h4>
+        <p class="text-xs text-slate-400 mt-2">Focus: Machine Learning for Climate Action & AI Ethics</p>
+      </div>
+
+      <!-- Cert 2 -->
+      <div class="glass-card p-5 rounded-lg border border-slate-800 hover:border-cyan-500/50 transition">
+        <p class="text-xs font-code text-blue-400 mb-1">IBM SkillsBuild</p>
+        <h4 class="text-lg font-semibold text-white">Data Fundamentals & AI Literacy</h4>
+        <p class="text-xs text-slate-400 mt-2">Verified credentials in data analysis, cleaning, & enterprise AI</p>
+      </div>
+
+      <!-- Cert 3 -->
+      <div class="glass-card p-5 rounded-lg border border-slate-800 hover:border-cyan-500/50 transition">
+        <p class="text-xs font-code text-purple-400 mb-1">Google</p>
+        <h4 class="text-lg font-semibold text-white">Google Cybersecurity Specialist</h4>
+        <p class="text-xs text-slate-400 mt-2">Security policies, cloud protection, & network defense</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 px-6 max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl font-bold text-white mb-4">Initiate Connection</h2>
+    <p class="text-slate-400 mb-8">
+      Whether you are looking to collaborate on AI projects, discuss data science roles, or connect, my inbox is always open.
+    </p>
+    <a href="mailto:sbusisogift820@gmail.com" class="inline-block px-8 py-4 font-code text-sm font-semibold text-cyan-400 border border-cyan-400 rounded hover:bg-cyan-400/10 transition glow-cyan">
+      send_message()
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-900 text-center font-code text-xs text-slate-600">
+    Designed & Built by Sbusiso Mtimunye © 2026
+  </footer>
+
+</body>
+</html>
